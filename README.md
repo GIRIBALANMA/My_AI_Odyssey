@@ -23,3 +23,4 @@ A structured workspace documenting my learning journey across Artificial Intelli
 | 2026-12-25 | Types of Machine Learning | Machine Learning | [01-types-of-machine-learning.md](02-machine-learning/01-types-of-machine-learning.md) |
 | 2026-12-25 | Data Collection & Preprocessing | Machine Learning | [02-data-collection-and-preprocessing.md](02-machine-learning/02-data-collection-and-preprocessing.md) |
 | 2026-12-25 | ANN Basics | Deep Learning | [01-ann-basics.md](03-deep-learning/01-ann-basics.md) |
+# My_AI_Odyssey
