@@ -14,13 +14,12 @@ A structured workspace documenting my learning journey across Artificial Intelli
 
 ## Learning Log
 
-| Date | Topic | Area | Notes / Link |
+| Date (DD/MM/YY) | Topic | Area | Notes / Link |
 | :--- | :--- | :--- | :--- |
-| 2026-12-25 | AI, ML & DL Overview | Foundations | [01-ai-ml-dl-overview.md](01-foundations/01-ai-ml-dl-overview.md) |
-| 2026-12-25 | NumPy | Foundations | [02-numpy.md](01-foundations/02-numpy.md) |
-| 2026-12-25 | Pandas | Foundations | [03-pandas.md](01-foundations/03-pandas.md) |
-| 2026-12-25 | Matplotlib | Foundations | [01-foundations/04-matplotlib.md](01-foundations/04-matplotlib.md) |
-| 2026-12-25 | Types of Machine Learning | Machine Learning | [01-types-of-machine-learning.md](02-machine-learning/01-types-of-machine-learning.md) |
-| 2026-12-25 | Data Collection & Preprocessing | Machine Learning | [02-data-collection-and-preprocessing.md](02-machine-learning/02-data-collection-and-preprocessing.md) |
-| 2026-12-25 | ANN Basics | Deep Learning | [01-ann-basics.md](03-deep-learning/01-ann-basics.md) |
-# My_AI_Odyssey
+| 20/12/26 | AI, ML & DL Overview | Foundations | [01-ai-ml-dl-overview.md](01-foundations/01-ai-ml-dl-overview.md) |
+| 21/12/26 | Types of Machine Learning | Machine Learning | [01-types-of-machine-learning.md](02-machine-learning/01-types-of-machine-learning.md) |
+| 21/12/26 | ANN Basics | Deep Learning | [01-ann-basics.md](03-deep-learning/01-ann-basics.md) |
+| 22/12/26 | NumPy | Foundations | [02-numpy.md](01-foundations/02-numpy.md) |
+| 23/12/26 | Pandas | Foundations | [03-pandas.md](01-foundations/03-pandas.md) |
+| 24/12/26 | Matplotlib | Foundations | [04-matplotlib.md](01-foundations/04-matplotlib.md) |
+| 25/12/26 | Data Collection & Preprocessing | Machine Learning | [02-data-collection-and-preprocessing.md](02-machine-learning/02-data-collection-and-preprocessing.md) |
