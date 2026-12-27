@@ -41,3 +41,5 @@ $$\text{IDF}(t) = \log\left(\frac{N(d)}{n(t)}\right)$$
 ### Combined Score
 
 $$\text{TF-IDF}(t, d) = \text{TF}(t, d) \times \text{IDF}(t)$$
+
+![TF-IDF Visualization](diagrams/tfidf-visualization.svg)
