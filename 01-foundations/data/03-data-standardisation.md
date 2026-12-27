@@ -6,6 +6,8 @@ $$z = \frac{x - \mu}{\sigma}$$
 
 Where $\mu$ is the mean and $\sigma$ is the standard deviation.
 
+![Data Standardisation Z-Score Diagram](diagrams/data-standardisation.svg)
+
 ```python
 from sklearn.preprocessing import StandardScaler
 

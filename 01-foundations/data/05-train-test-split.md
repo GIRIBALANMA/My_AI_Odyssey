@@ -2,11 +2,7 @@
 
 A model should perform well on unseen data. Directly evaluating on real-world unseen data without prior testing is risky, so we split the dataset into training and testing sets and use the test split as unseen data.
 
-```mermaid
-flowchart TB
-    D["Dataset (100%)"] --> Tr["Training Set (80%)"]
-    D --> Te["Testing Set (20%)"]
-```
+![Train and Test Split Diagram](diagrams/train-test-split.svg)
 
 ```python
 from sklearn.model_selection import train_test_split

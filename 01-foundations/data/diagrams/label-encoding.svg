@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" font-family="system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="280" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Left Column: Categorical Text -->
+  <text x="150" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Categorical Column (Text)</text>
+  <rect x="65" y="54" width="170" height="36" rx="8" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="150" y="77" text-anchor="middle" font-size="13" font-weight="600" fill="#991b1b">"Red"</text>
+
+  <rect x="65" y="102" width="170" height="36" rx="8" fill="#dcfce7" stroke="#86efac"/>
+  <text x="150" y="125" text-anchor="middle" font-size="13" font-weight="600" fill="#166534">"Green"</text>
+
+  <rect x="65" y="150" width="170" height="36" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
+  <text x="150" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#1e40af">"Blue"</text>
+
+  <rect x="65" y="198" width="170" height="36" rx="8" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="150" y="221" text-anchor="middle" font-size="13" font-weight="600" fill="#991b1b">"Red"</text>
+
+  <!-- Center Encoder Box -->
+  <line x1="255" y1="144" x2="315" y2="144" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="325" y="114" width="120" height="60" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="385" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">LabelEncoder</text>
+  <text x="385" y="158" text-anchor="middle" font-size="11" fill="#64748b">A–Z → 0, 1, 2</text>
+  <line x1="455" y1="144" x2="515" y2="144" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Right Column: Encoded Integers -->
+  <text x="615" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Encoded Output (Integers)</text>
+  <rect x="530" y="54" width="170" height="36" rx="8" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="615" y="77" text-anchor="middle" font-size="14" font-weight="700" fill="#991b1b">2</text>
+
+  <rect x="530" y="102" width="170" height="36" rx="8" fill="#dcfce7" stroke="#86efac"/>
+  <text x="615" y="125" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">1</text>
+
+  <rect x="530" y="150" width="170" height="36" rx="8" fill="#dbeafe" stroke="#93c5fd"/>
+  <text x="615" y="173" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">0</text>
+
+  <rect x="530" y="198" width="170" height="36" rx="8" fill="#fee2e2" stroke="#fca5a5"/>
+  <text x="615" y="221" text-anchor="middle" font-size="14" font-weight="700" fill="#991b1b">2</text>
+
+  <!-- Footer legend -->
+  <text x="380" y="262" text-anchor="middle" font-size="11.5" fill="#475569">Alphabetical mapping: "Blue" → 0 · "Green" → 1 · "Red" → 2</text>
+</svg>

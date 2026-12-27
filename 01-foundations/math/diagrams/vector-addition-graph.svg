@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" width="420" height="340" font-family="system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="axis-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <rect width="420" height="340" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Axes: Origin (130, 185), scale 32px/unit -->
+  <line x1="50" y1="185" x2="370" y2="185" stroke="#64748b" stroke-width="1.4" marker-start="url(#axis-arr)" marker-end="url(#axis-arr)"/>
+  <line x1="130" y1="310" x2="130" y2="40" stroke="#64748b" stroke-width="1.4" marker-start="url(#axis-arr)" marker-end="url(#axis-arr)"/>
+  <text x="378" y="189" font-size="12" font-weight="600" fill="#475569">x₁</text>
+  <text x="136" y="44" font-size="12" font-weight="600" fill="#475569">x₂</text>
+
+  <!-- Parallelogram dashed lines -->
+  <g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 4">
+    <line x1="194" y1="89" x2="290" y2="153"/>
+    <line x1="226" y1="249" x2="290" y2="153"/>
+  </g>
+
+  <!-- x1 = (2, 3) -->
+  <line x1="130" y1="185" x2="191" y2="93" stroke="#2563eb" stroke-width="2.4" marker-end="url(#arr-blue)"/>
+  <text x="196" y="81" font-size="12" font-weight="600" fill="#2563eb">x₁ = (2, 3)</text>
+
+  <!-- x2 = (3, -2) -->
+  <line x1="130" y1="185" x2="222" y2="246" stroke="#dc2626" stroke-width="2.4" marker-end="url(#arr-red)"/>
+  <text x="230" y="261" font-size="12" font-weight="600" fill="#dc2626">x₂ = (3, -2)</text>
+
+  <!-- x3 = (5, 1) -->
+  <line x1="130" y1="185" x2="285" y2="154" stroke="#16a34a" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <text x="296" y="149" font-size="12" font-weight="700" fill="#16a34a">x₃ = (5, 1)</text>
+</svg>

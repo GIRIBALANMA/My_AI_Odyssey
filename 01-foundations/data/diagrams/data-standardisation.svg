@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="system-ui, -apple-system, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="300" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Left Panel: Before -->
+  <text x="165" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Before Standardisation (Raw Scale)</text>
+  <line x1="40" y1="220" x2="295" y2="220" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Bell curve shifted right & wide -->
+  <path d="M 55 218 C 95 218, 125 90, 175 90 C 225 90, 255 218, 285 218" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- Mean dashed line -->
+  <line x1="175" y1="85" x2="175" y2="220" stroke="#1e40af" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="175" y="240" text-anchor="middle" font-size="12" font-weight="600" fill="#1e40af">μ = 65,000</text>
+  <text x="70" y="240" text-anchor="middle" font-size="11" fill="#64748b">20k</text>
+  <text x="275" y="240" text-anchor="middle" font-size="11" fill="#64748b">110k</text>
+  <text x="165" y="268" text-anchor="middle" font-size="11.5" fill="#475569">Large values dominate small-scale features</text>
+
+  <!-- Center Arrow -->
+  <line x1="315" y1="155" x2="435" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="328" y="120" width="96" height="26" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="376" y="137" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">z = (x - μ) / σ</text>
+
+  <!-- Right Panel: After -->
+  <text x="595" y="34" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">After Standardisation (Z-Score)</text>
+  <line x1="465" y1="220" x2="725" y2="220" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Centered bell curve -->
+  <path d="M 510 218 C 545 218, 560 75, 595 75 C 630 75, 645 218, 680 218" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <!-- Mean = 0 line -->
+  <line x1="595" y1="70" x2="595" y2="220" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="595" y="240" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">μ = 0</text>
+  <text x="530" y="240" text-anchor="middle" font-size="11" fill="#64748b">-2σ</text>
+  <text x="660" y="240" text-anchor="middle" font-size="11" fill="#64748b">+2σ</text>
+  <text x="595" y="268" text-anchor="middle" font-size="11.5" fill="#15803d" font-weight="600">Mean = 0 · Std Dev (σ) = 1</text>
+</svg>

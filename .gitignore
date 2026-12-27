@@ -57,3 +57,6 @@ mlruns/
 Thumbs.db
 .vscode/
 .idea/
+
+# Personal notes
+FUTURE_PLANS.md
