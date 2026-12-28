@@ -27,7 +27,7 @@ $$\text{Cosine Similarity} = \frac{\text{Dot Product}}{\text{Size}} \quad \text{
 
 | Feature | Dot Product | Cosine Similarity |
 | :--- | :--- | :--- |
-| **Formula** | $\vec{A} \cdot \vec{B} = \|\vec{A}\|\|\vec{B}\| \cos\theta$ | $\cos\theta = \dfrac{\vec{A} \cdot \vec{B}}{\|\vec{A}\|\|\vec{B}\|}$ |
+| **Formula** | $\vec{A} \cdot \vec{B} = \lVert\vec{A}\rVert\lVert\vec{B}\rVert \cos\theta$ | $\cos\theta = \dfrac{\vec{A} \cdot \vec{B}}{\lVert\vec{A}\rVert\lVert\vec{B}\rVert}$ |
 | **Sensitivity to Length** | Yes — longer vectors give bigger scores | No — length is divided out |
 | **Output Range** | $(-\infty, \infty)$ | $[-1, 1]$ |
 | **When to Use** | Where weights matter (e.g., Neural Networks) | Where pure similarity matters (e.g., text/embeddings) |

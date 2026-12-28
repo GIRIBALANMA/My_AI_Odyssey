@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="760" height="320" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Top Left: Null / Zero Matrix -->
+  <rect x="20" y="18" width="350" height="122" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="195" y="40" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">1. Null / Zero Matrix (All 0s)</text>
+
+  <path d="M 65 56 L 57 56 L 57 116 L 65 116" fill="none" stroke="#475569" stroke-width="2"/>
+  <path d="M 111 56 L 119 56 L 119 116 L 111 116" fill="none" stroke="#475569" stroke-width="2"/>
+  <text x="88" y="79" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" letter-spacing="4">0 0</text>
+  <text x="88" y="105" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" letter-spacing="4">0 0</text>
+  <text x="136" y="124" font-size="11" fill="#64748b">2×2</text>
+
+  <path d="M 190 50 L 182 50 L 182 126 L 190 126" fill="none" stroke="#475569" stroke-width="2"/>
+  <path d="M 282 50 L 290 50 L 290 126 L 282 126" fill="none" stroke="#475569" stroke-width="2"/>
+  <text x="236" y="67" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" letter-spacing="5">0 0 0 0</text>
+  <text x="236" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" letter-spacing="5">0 0 0 0</text>
+  <text x="236" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" letter-spacing="5">0 0 0 0</text>
+  <text x="236" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" letter-spacing="5">0 0 0 0</text>
+  <text x="306" y="128" font-size="11" fill="#64748b">4×4</text>
+
+  <!-- Top Right: Identity Matrix -->
+  <rect x="390" y="18" width="350" height="122" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="565" y="40" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e40af">2. Identity Matrix I (Diagonal = 1)</text>
+
+  <path d="M 435 56 L 427 56 L 427 116 L 435 116" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <path d="M 481 56 L 489 56 L 489 116 L 481 116" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="458" y="79" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" letter-spacing="4"><tspan fill="#2563eb">1</tspan> 0</text>
+  <text x="458" y="105" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a" letter-spacing="4">0 <tspan fill="#2563eb">1</tspan></text>
+  <text x="506" y="124" font-size="11" fill="#1e40af">2×2</text>
+
+  <path d="M 560 50 L 552 50 L 552 126 L 560 126" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <path d="M 652 50 L 660 50 L 660 126 L 652 126" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="606" y="67" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" letter-spacing="5"><tspan fill="#2563eb">1</tspan> 0 0 0</text>
+  <text x="606" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" letter-spacing="5">0 <tspan fill="#2563eb">1</tspan> 0 0</text>
+  <text x="606" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" letter-spacing="5">0 0 <tspan fill="#2563eb">1</tspan> 0</text>
+  <text x="606" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" letter-spacing="5">0 0 0 <tspan fill="#2563eb">1</tspan></text>
+  <text x="676" y="128" font-size="11" fill="#1e40af">4×4</text>
+
+  <!-- Bottom: Transpose Matrix -->
+  <rect x="20" y="156" width="720" height="146" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="380" y="180" text-anchor="middle" font-size="13.5" font-weight="700" fill="#166534">3. Transpose Matrix (Aᵀ — Rows Become Columns)</text>
+
+  <!-- A (3x3) -> A^T (3x3) -->
+  <text x="48" y="242" font-size="14" font-weight="700" fill="#0f172a">A =</text>
+  <path d="M 88 200 L 80 200 L 80 278 L 88 278" fill="none" stroke="#16a34a" stroke-width="2"/>
+  <path d="M 164 200 L 172 200 L 172 278 L 164 278" fill="none" stroke="#16a34a" stroke-width="2"/>
+  <text x="126" y="220" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" letter-spacing="5">1 2 3</text>
+  <text x="126" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" letter-spacing="5">4 5 6</text>
+  <text x="126" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" letter-spacing="5">7 8 9</text>
+
+  <text x="198" y="242" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a">→</text>
+
+  <text x="220" y="242" font-size="14" font-weight="700" fill="#166534">Aᵀ =</text>
+  <path d="M 268 200 L 260 200 L 260 278 L 268 278" fill="none" stroke="#16a34a" stroke-width="2"/>
+  <path d="M 344 200 L 352 200 L 352 278 L 344 278" fill="none" stroke="#16a34a" stroke-width="2"/>
+  <text x="306" y="220" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" letter-spacing="5">1 4 7</text>
+  <text x="306" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" letter-spacing="5">2 5 8</text>
+  <text x="306" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" letter-spacing="5">3 6 9</text>
+
+  <line x1="385" y1="194" x2="385" y2="288" stroke="#bbf7d0" stroke-width="1.5"/>
+
+  <!-- B (2x3) -> B^T (3x2) -->
+  <text x="415" y="242" font-size="14" font-weight="700" fill="#0f172a">B =</text>
+  <path d="M 455 212 L 447 212 L 447 266 L 455 266" fill="none" stroke="#16a34a" stroke-width="2"/>
+  <path d="M 531 212 L 539 212 L 539 266 L 531 266" fill="none" stroke="#16a34a" stroke-width="2"/>
+  <text x="493" y="234" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" letter-spacing="5">1 2 3</text>
+  <text x="493" y="256" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" letter-spacing="5">4 5 6</text>
+  <text x="493" y="286" text-anchor="middle" font-size="11" fill="#15803d">2×3</text>
+
+  <text x="562" y="242" text-anchor="middle" font-size="16" font-weight="700" fill="#16a34a">→</text>
+
+  <text x="582" y="242" font-size="14" font-weight="700" fill="#166534">Bᵀ =</text>
+  <path d="M 632 200 L 624 200 L 624 278 L 632 278" fill="none" stroke="#16a34a" stroke-width="2"/>
+  <path d="M 686 200 L 694 200 L 694 278 L 686 278" fill="none" stroke="#16a34a" stroke-width="2"/>
+  <text x="659" y="220" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" letter-spacing="5">1 4</text>
+  <text x="659" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" letter-spacing="5">2 5</text>
+  <text x="659" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" letter-spacing="5">3 6</text>
+  <text x="708" y="280" font-size="11" fill="#15803d">3×2</text>
+</svg>
