@@ -43,3 +43,23 @@ $$\text{IDF}(t) = \log\left(\frac{N(d)}{n(t)}\right)$$
 $$\text{TF-IDF}(t, d) = \text{TF}(t, d) \times \text{IDF}(t)$$
 
 ![TF-IDF Visualization](diagrams/tfidf-visualization.svg)
+
+---
+
+## Python Implementation (`TfidfVectorizer`)
+
+```python
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+docs = [
+    "Customer requested a refund for the duplicate charge",
+    "The chargeback was filed after the refund failed",
+    "The order was delivered on time",
+]
+
+vectorizer = TfidfVectorizer()
+X = vectorizer.fit_transform(docs)
+
+print("Vocabulary:", vectorizer.get_feature_names_out())
+print("TF-IDF Matrix:\n", X.toarray().round(2))
+```

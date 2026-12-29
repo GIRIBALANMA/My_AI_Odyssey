@@ -52,9 +52,21 @@ $$\text{Cosine Similarity} = \frac{\text{Dot Product}}{\text{Size}} \quad \text{
 ```python
 import numpy as np
 
+def cosine_similarity(u, v):
+    return np.dot(u, v) / (np.linalg.norm(u) * np.linalg.norm(v))
+
 a = np.array([2, 3])
 b = np.array([4, 1])
 
-dot_product = np.dot(a, b)
-cosine_sim = dot_product / (np.linalg.norm(a) * np.linalg.norm(b))
+print("Dot Product:", np.dot(a, b))
+print(f"Cosine Similarity: {cosine_similarity(a, b):.4f}")
+
+# Key angle benchmarks
+v_same = np.array([4, 6])      # 0°   -> 1.0
+v_orth = np.array([-3, 2])     # 90°  -> 0.0
+v_opp  = np.array([-2, -3])    # 180° -> -1.0
+
+print("0° (same):      ", cosine_similarity(a, v_same))
+print("90° (orthogonal):", cosine_similarity(a, v_orth))
+print("180° (opposite):", cosine_similarity(a, v_opp))
 ```

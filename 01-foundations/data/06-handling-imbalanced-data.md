@@ -39,3 +39,22 @@ xychart-beta
     y-axis "Samples" 0 --> 100
     bar [15, 15]
 ```
+
+---
+
+## Python Implementation
+
+```python
+import pandas as pd
+
+# Suppose df has a 'Class' column where 0 = normal (9900) and 1 = fraud (100)
+majority = df[df["Class"] == 0]
+minority = df[df["Class"] == 1]
+
+# Undersample majority class to match minority count
+majority_downsampled = majority.sample(n=len(minority), random_state=42)
+
+# Combine into a balanced dataset
+df_balanced = pd.concat([majority_downsampled, minority]).sample(frac=1, random_state=42)
+print(df_balanced["Class"].value_counts())
+```

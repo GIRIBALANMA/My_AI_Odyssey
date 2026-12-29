@@ -96,12 +96,14 @@ arr = np.eye(4)
 # Random floats between 0 and 1 (3 rows, 4 columns)
 np.random.random((3, 4))
 
-# Random integers: np.random.randint(start, end, dimensions)
-np.random.randint(2, 7, (3, 3))
-# Example output:
-# [[2 7 3]
-#  [4 6 5]
-#  [2 2 4]]
+# Random integers: np.random.randint(low, high=None, size=None, dtype=int)
+# Note: 'high' is exclusive [low, high)
+np.random.randint(10)                             # Single int in [0, 10)
+np.random.randint(2, 7)                           # Single int in [2, 7) -> 2..6
+np.random.randint(1, 100, size=5)                 # 1D array of 5 ints
+np.random.randint(2, 7, size=(3, 3))              # 2D (3x3) matrix
+np.random.randint(0, 2, size=(2, 3, 4))           # 3D array (2 blocks, 3 rows, 4 cols)
+np.random.randint(0, 256, size=(2, 2), dtype=np.uint8)  # Specify integer dtype
 
 # Evenly spaced N values: np.linspace(start, end, num_values)
 np.linspace(10, 30, 5)
@@ -128,6 +130,17 @@ print(np_array)  # [10 20 30 40]
 | `arr.ndim` | Number of dimensions (`1`, `2`, `3`, ...) |
 | `arr.size` | Total number of elements in the array |
 | `arr.dtype` | Data type of the elements in the array |
+
+```python
+a1 = np.array([10, 20, 30, 40])
+a2 = np.random.randint(1, 10, size=(2, 4))
+a3 = np.zeros((2, 3, 4))
+
+print(a1.shape)  # (4,)       -> 1D with 4 elements
+print(a2.shape)  # (2, 4)    -> 2 rows, 4 columns
+print(a3.shape)  # (2, 3, 4) -> 2 blocks, 3 rows, 4 columns
+print(a2.ndim, a2.size, a2.dtype)  # 2  8  int64
+```
 
 ## Math Operations
 

@@ -68,3 +68,28 @@ flowchart LR
     Agent -->|Action| Environment
     Environment -->|State & Reward| Agent
 ```
+
+---
+
+## Python Quick Examples (`scikit-learn`)
+
+```python
+import numpy as np
+from sklearn.linear_model import LinearRegression, LogisticRegression
+from sklearn.cluster import KMeans
+
+# 1. Supervised — Regression (predict continuous value)
+X = np.array([[1], [2], [3], [4]])
+y_reg = np.array([2, 4, 6, 8])
+reg = LinearRegression().fit(X, y_reg)
+print("Regression prediction for 5:", reg.predict([[5]])[0])
+
+# 2. Supervised — Classification (predict class label)
+y_cls = np.array([0, 0, 1, 1])
+clf = LogisticRegression().fit(X, y_cls)
+print("Classification prediction for 3.5:", clf.predict([[3.5]])[0])
+
+# 3. Unsupervised — Clustering (no labels needed)
+kmeans = KMeans(n_clusters=2, n_init="auto", random_state=42).fit(X)
+print("Cluster assignments:", kmeans.labels_)
+```

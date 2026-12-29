@@ -45,3 +45,25 @@ Where:
 - $x_i$ = input features
 - $w_i$ = corresponding weights
 - $b$ = bias term
+
+---
+
+## Python Implementation (Single Neuron Forward Pass)
+
+```python
+import numpy as np
+
+# Inputs, weights, and bias
+x = np.array([1.5, 2.0, -0.5])
+w = np.array([0.8, -0.4, 1.2])
+b = 0.5
+
+# Weighted sum + bias
+z = np.dot(w, x) + b
+
+# Activation functions
+relu = max(0.0, z)
+sigmoid = 1 / (1 + np.exp(-z))
+
+print(f"z = {z:.3f}, ReLU = {relu:.3f}, Sigmoid = {sigmoid:.3f}")
+```

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="760" height="250" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Left: Matrix Multiplication (A @ B) -->
+  <rect x="20" y="18" width="352" height="214" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="196" y="42" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">Matrix Multiplication (A @ B)</text>
+  <text x="196" y="60" text-anchor="middle" font-size="11" fill="#3b82f6">Row × Column dot product · Rule: cols(A) = rows(B)</text>
+
+  <!-- A -->
+  <path d="M 46 82 L 40 82 L 40 128 L 46 128" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <path d="M 86 82 L 92 82 L 92 128 L 86 128" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <text x="66" y="101" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a" letter-spacing="5">1 2</text>
+  <text x="66" y="121" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a" letter-spacing="5">3 4</text>
+
+  <text x="106" y="110" font-size="14" font-weight="700" fill="#1e40af">@</text>
+
+  <!-- B -->
+  <path d="M 130 82 L 124 82 L 124 128 L 130 128" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <path d="M 170 82 L 176 82 L 176 128 L 170 128" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <text x="150" y="101" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a" letter-spacing="5">5 6</text>
+  <text x="150" y="121" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a" letter-spacing="5">7 8</text>
+
+  <text x="192" y="110" font-size="15" font-weight="700" fill="#475569">=</text>
+
+  <!-- Result -->
+  <path d="M 218 82 L 212 82 L 212 128 L 218 128" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <path d="M 278 82 L 284 82 L 284 128 L 278 128" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="248" y="101" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">19  22</text>
+  <text x="248" y="121" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">43  50</text>
+
+  <text x="196" y="164" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Top-left = (1×5) + (2×7) = 19</text>
+  <text x="196" y="182" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Top-right = (1×6) + (2×8) = 22</text>
+  <text x="196" y="212" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e40af">Python: A @ B  or  np.matmul(A, B)</text>
+
+  <!-- Right: Element-Wise Multiplication (A * B) -->
+  <rect x="388" y="18" width="352" height="214" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="564" y="42" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">Element-Wise Multiplication (A * B)</text>
+  <text x="564" y="60" text-anchor="middle" font-size="11" fill="#15803d">Position-by-position · Rule: A.shape = B.shape</text>
+
+  <!-- A -->
+  <path d="M 414 82 L 408 82 L 408 128 L 414 128" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <path d="M 454 82 L 460 82 L 460 128 L 454 128" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <text x="434" y="101" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a" letter-spacing="5">1 2</text>
+  <text x="434" y="121" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a" letter-spacing="5">3 4</text>
+
+  <text x="476" y="112" font-size="16" font-weight="700" fill="#16a34a">*</text>
+
+  <!-- B -->
+  <path d="M 498 82 L 492 82 L 492 128 L 498 128" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <path d="M 538 82 L 544 82 L 544 128 L 538 128" fill="none" stroke="#475569" stroke-width="1.8"/>
+  <text x="518" y="101" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a" letter-spacing="5">5 6</text>
+  <text x="518" y="121" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a" letter-spacing="5">7 8</text>
+
+  <text x="560" y="110" font-size="15" font-weight="700" fill="#475569">=</text>
+
+  <!-- Result -->
+  <path d="M 586 82 L 580 82 L 580 128 L 586 128" fill="none" stroke="#16a34a" stroke-width="2.2"/>
+  <path d="M 646 82 L 652 82 L 652 128 L 646 128" fill="none" stroke="#16a34a" stroke-width="2.2"/>
+  <text x="616" y="101" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">5   12</text>
+  <text x="616" y="121" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">21  32</text>
+
+  <text x="564" y="164" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Top-left = 1 × 5 = 5   ·   Top-right = 2 × 6 = 12</text>
+  <text x="564" y="182" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Bottom-left = 3 × 7 = 21 · Bottom-right = 4 × 8 = 32</text>
+  <text x="564" y="212" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">Python: A * B  or  np.multiply(A, B)</text>
+</svg>
